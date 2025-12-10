@@ -1,0 +1,3 @@
+C:/Users/T-GAMER/Documents/Visual Studio 2022/STM32Test/build/debug/CMakeFiles/STM32Test.dir
+C:/Users/T-GAMER/Documents/Visual Studio 2022/STM32Test/build/debug/CMakeFiles/edit_cache.dir
+C:/Users/T-GAMER/Documents/Visual Studio 2022/STM32Test/build/debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,11 @@
+CMakeLists.txt.user
+CMakeCache.txt
+CMakerFiles
+CMakerScripts
+Testing
+Makerfile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+_deps
+CMakerUserPresets.json

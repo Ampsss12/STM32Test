@@ -1,0 +1,6 @@
+# ninja log v5
+24	116	7870341130259046	CMakeFiles/STM32Test.dir/Startup/startup_stm32f411ceux.s.obj	316bfd452999e408
+3	124	7870341130339221	CMakeFiles/STM32Test.dir/Src/main.c.obj	866bf36f264ef31e
+17	153	7870341130649246	CMakeFiles/STM32Test.dir/Src/sysmem.c.obj	db57c513bca7f041
+10	236	7870341131479556	CMakeFiles/STM32Test.dir/Src/syscall.c.obj	2390bcc4e9e6e08d
+237	545	7870341133040476	STM32Test.elf	132d75b07f26c6d2
